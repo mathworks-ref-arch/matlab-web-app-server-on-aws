@@ -18,7 +18,7 @@ import traceback
 def main(keypairname, password, location_arg, platform_arg, git_token, SSLCertificateARN):
     # Reference architectures in production.
     # Deploy a stack for creating VPC with 2 subnets
-    existing_template_url = "https://matlab-web-app-server-templates.s3.amazonaws.com/r2022a_refarch/VPCStack.yml"
+    existing_template_url = "https://matlab-web-app-server-templates.s3.amazonaws.com/r2022a_refarch/VPCStack_new.yml"
     ipAddress = requests.get("https://api.ipify.org").text + "/32"
     
     vpc_parameters = [
